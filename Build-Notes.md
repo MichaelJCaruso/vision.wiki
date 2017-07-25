@@ -1,7 +1,8 @@
 ## Prerequisites
 ### Linux
-* libuuid-devel
-* ncurses-devel
+* libuuid-devel (ubuntu 16.04/ centos 7)
+* libncurses5-dev (ubuntu 16.04)
+* ncurses-devel (centos 7)
 
 ## Software Directories
 ### Active
